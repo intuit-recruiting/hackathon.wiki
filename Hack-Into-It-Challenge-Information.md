@@ -26,7 +26,7 @@ How will people “find” this app? This novel app will be part of the user exp
 _**Bonus criteria**_
 •	Demonstrates usage of sophisticated natural language processing and data mining algorithms
 
-**Judging criteria**
+## **Judging criteria**
 * The solution is novel (new to the world) or has high durable advantage (10x better than closest competitor)
 * The execution of the app demonstrates high level architecture design
 * Code hygiene (more detail here)
