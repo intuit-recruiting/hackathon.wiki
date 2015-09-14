@@ -1,4 +1,4 @@
-Welcome to Hack Into It Challenge
+# **Welcome to Hack Into It Challenge!**
 
 **Overview of the Challenge**
 Using expert advice and content from Intuit’s TurboTax blog, TurboTax  AnswerXchange and TurboTax YouTube channel, build an app to help people understand tax implications of important life changes, specific to 1. Buying your first home, 2. Having your first baby, 3. and/or getting married. The constraints are…your solution must have “built in” intelligence in the way it presents the content (considerations include how you categorize the content and how you would adjust the ranking of the content based on customer behavior) and it must be working code (not just a clickable prototype). 
