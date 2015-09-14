@@ -12,11 +12,11 @@ How will people “find” this app? This novel app will be part of the user exp
 * Zillow.com or Thenest.com(from community page)  for those who are seeking financial advice or trying to understand tax implications around buying their first home
 
 ## Submit a working app with working code that…
-o	Demonstrates “intelligence” in the way that the data is presented in each of these use cases – no hard-coded rules please
-o	Categorizes the data
-o	Showcases efficient and optimal use of the given data 
-o	Demonstrates quick response times for all user interactions
-o	Demonstrates an intuitive user experience
+* Demonstrates “intelligence” in the way that the data is presented in each of these use cases – no hard-coded rules please
+* Categorizes the data
+* Showcases efficient and optimal use of the given data 
+* Demonstrates quick response times for all user interactions
+* Demonstrates an intuitive user experience
 
 _**Bonus criteria**_
 •	Demonstrates usage of sophisticated natural language processing and data mining algorithms
@@ -27,7 +27,7 @@ _**Bonus criteria**_
 •	Code hygiene (more detail here)
 •	Organized code (more detail here)
 
-### Submission point: All solutions/code submitted by 4 pm PST on 9/26
+### Submission point: All solutions/code submitted by 4 pm PST on 9/26 (For UC Berkeley students only)
 **Individuals and teams submit their code here: https://github.com/Intuit-CTG**
 You will need to create a Github account (if you don’t already have one) and either send it to us ahead of time or at the start of the hackathon so that we can invite you to our private Github organization.
 
