@@ -40,4 +40,3 @@ You will need to create a Github account (if you don’t already have one) and e
 ### **Presentations (4:30-6 pm on 9/26)** (For UC Berkeley students only)
 * Individuals or teams who ‘pass’ acceptance criteria upon submission in Git (synch up to their master branch) will be asked to present their solution to set of judges
 * Individuals or teams has 7 min to “pitch” their solutions 
-
