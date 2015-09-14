@@ -4,11 +4,13 @@
 
 Using expert advice and content from Intuit’s TurboTax blog, TurboTax  AnswerXchange and TurboTax YouTube channel, build an app to help people understand tax implications of important life changes, specific to 1. Buying your first home, 2. Having your first baby, 3. and/or getting married. The constraints are…your solution must have “built in” intelligence in the way it presents the content (considerations include how you categorize the content and how you would adjust the ranking of the content based on customer behavior) and it must be working code (not just a clickable prototype). 
 
-**Details and Acceptance Criteria**
-# How will people “find” this app? This novel app will be part of the user experience of those who visit sites like:
-o	Theknot.com (from community page) – for those who are seeking financial advice or trying to understand tax implications around getting married
-o	Thebump.com (from community page) – for those who are seeking financial advice or trying to understand tax implications around having their first baby.
-o	Zillow.com or Thenest.com(from community page)  for those who are seeking financial advice or trying to understand tax implications around buying their first home
+## **Details and Acceptance Criteria**
+How will people “find” this app? This novel app will be part of the user experience of those who visit sites like:
+
+* Theknot.com (from community page) – for those who are seeking financial advice or trying to understand tax implications around getting married
+* Thebump.com (from community page) – for those who are seeking financial advice or trying to understand tax implications around having their first baby.
+* Zillow.com or Thenest.com(from community page)  for those who are seeking financial advice or trying to understand tax implications around buying their first home
+
 ## Submit a working app with working code that…
 o	Demonstrates “intelligence” in the way that the data is presented in each of these use cases – no hard-coded rules please
 o	Categorizes the data
