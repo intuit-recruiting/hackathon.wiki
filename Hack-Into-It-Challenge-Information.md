@@ -29,8 +29,8 @@ _**Bonus criteria**_
 ## **Judging criteria**
 * The solution is novel (new to the world) or has high durable advantage (10x better than closest competitor)
 * The execution of the app demonstrates high level architecture design
-* Code hygiene (more detail here)
-* Organized code (more detail here)
+* Code hygiene 
+* Organized code 
 
 ### Submission point: All solutions/code submitted by 4 pm PST on 9/26 (For UC Berkeley students only)
 **Individuals and teams submit their code here: https://github.com/Intuit-CTG**
