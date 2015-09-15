@@ -32,7 +32,7 @@ _**Bonus criteria**_
 * Code hygiene 
 * Organized code 
 
-### Submission point: All solutions/code submitted by 4 pm PST on 9/26 (For UC Berkeley students only; RIT and NEU students submit solutions as they complete them)
+### Submission point: All solutions/code submitted by 4 pm PST on 9/26 (For UC Berkeley students only; RIT and NEU students submit solutions as they complete them via http://tinyurl.com/RITChallenge)
 **Individuals and teams submit their code here: https://github.com/Intuit-CTG**
 
 You will need to create a Github account (if you don’t already have one) and either send it to us ahead of time or at the start of the hackathon so that we can invite you to our private Github organization.
