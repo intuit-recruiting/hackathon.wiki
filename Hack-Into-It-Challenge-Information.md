@@ -27,10 +27,10 @@ _**Bonus criteria**_
 •	Demonstrates usage of sophisticated natural language processing and data mining algorithms
 
 ## **Judging criteria**
-* The solution is novel (new to the world) or has high durable advantage (10x better than closest competitor)
-* The execution of the app demonstrates high level architecture design
-* Code hygiene 
-* Organized code 
+* Team is optimally organized and leverages each person's strength
+* The solution makes use of appropriate data structure and algorithms.The solution is also creative (How creative was your algorithm?) 
+* The user experience is simple and intuitive
+* Extra credit and bonus points - Demonstrates usage of sophisticated natural language processing and data mining algorithms
 
 ### Submission point: All solutions/code submitted by 4 pm PST on 9/26 
 **Individuals and teams submit their code here: https://github.com/Intuit-CTG**
