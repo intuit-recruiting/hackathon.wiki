@@ -28,7 +28,7 @@ _**Bonus criteria**_
 
 ## **Judging criteria**
 * Team is optimally organized and leverages each person's strength
-* The solution makes use of appropriate data structure and algorithms.The solution is also creative (How creative was your algorithm?) 
+* The solution makes use of appropriate data structure and algorithms...and the solution is also creative (How creative was your algorithm?) 
 * The user experience is simple and intuitive
 * Extra credit and bonus points - Demonstrates usage of sophisticated natural language processing and data mining algorithms
 
